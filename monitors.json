@@ -1,10 +1,10 @@
 [
   {
-    "name": "DMIT 香港站（通用，待精修）",
-    "url": "https://www.dmit.io/store",
+    "name": "DMIT LAX.AS3.Pro.TINY（10.9 USD/月）",
+    "url": "https://www.dmit.io/cart.php?a=add&pid=253",
     "stock": "badge",
-    "oos_pattern": "Out\\s+of\\s+Stock|Sold\\s+Out|缺货|缺貨|售罄",
-    "buy_url": "https://www.dmit.io/store",
+    "oos_pattern": "Out\\s+of\\s+Stock|Sold\\s+Out|缺货|缺貨|售罄|无货",
+    "buy_url": "https://www.dmit.io/cart.php?a=add&pid=253",
     "notify_above": 0,
     "fetch": "flare"
   },
