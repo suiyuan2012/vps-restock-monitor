@@ -1,0 +1,83 @@
+[
+  {
+    "name": "DMIT 香港站（通用，待精修）",
+    "url": "https://www.dmit.io/store",
+    "stock": "badge",
+    "oos_pattern": "Out\\s+of\\s+Stock|Sold\\s+Out|缺货|缺貨|售罄",
+    "buy_url": "https://www.dmit.io/store",
+    "notify_above": 0,
+    "fetch": "flare"
+  },
+  {
+    "name": "VMISS 洛杉矶 CN2 GIA Basic（$6 CAD/月）",
+    "url": "https://app.vmiss.com/store/us-los-angeles-cn2",
+    "stock": "badge",
+    "oos_pattern": "US\\.LA\\.CN2\\.Basic[\\s\\S]{0,200}?(?:0\\s*(?:Available|可用)|Out of Stock|缺货|缺貨|售罄)",
+    "buy_url": "https://app.vmiss.com/store/us-los-angeles-cn2/basic",
+    "notify_above": 0,
+    "fetch": "flare"
+  },
+  {
+    "name": "VMISS 洛杉矶 CN2 GIA Core（$12 CAD/月）",
+    "url": "https://app.vmiss.com/store/us-los-angeles-cn2",
+    "stock": "badge",
+    "oos_pattern": "US\\.LA\\.CN2\\.Core[\\s\\S]{0,200}?(?:0\\s*(?:Available|可用)|Out of Stock|缺货|缺貨|售罄)",
+    "buy_url": "https://app.vmiss.com/store/us-los-angeles-cn2/core",
+    "notify_above": 0,
+    "fetch": "flare"
+  },
+  {
+    "name": "VMISS 洛杉矶 TRI Basic（$5 CAD/月）",
+    "url": "https://app.vmiss.com/store/us-los-angeles-tri",
+    "stock": "badge",
+    "oos_pattern": "US\\.LA\\.TRI\\.Basic[\\s\\S]{0,200}?(?:0\\s*(?:Available|可用)|Out of Stock|缺货|缺貨|售罄)",
+    "buy_url": "https://app.vmiss.com/store/us-los-angeles-tri/basic",
+    "notify_above": 0,
+    "fetch": "flare"
+  },
+  {
+    "name": "VMISS 洛杉矶 TRI Core（$10 CAD/月）",
+    "url": "https://app.vmiss.com/store/us-los-angeles-tri",
+    "stock": "badge",
+    "oos_pattern": "US\\.LA\\.TRI\\.Core[\\s\\S]{0,200}?(?:0\\s*(?:Available|可用)|Out of Stock|缺货|缺貨|售罄)",
+    "buy_url": "https://app.vmiss.com/store/us-los-angeles-tri/core",
+    "notify_above": 0,
+    "fetch": "flare"
+  },
+  {
+    "name": "VMISS 洛杉矶 TRI DC2 Basic（$5 CAD/月）",
+    "url": "https://app.vmiss.com/store/us-los-angeles-bgp",
+    "stock": "badge",
+    "oos_pattern": "US\\.LA\\.TRI\\.DC2\\.Basic[\\s\\S]{0,200}?(?:0\\s*(?:Available|可用)|Out of Stock|缺货|缺貨|售罄)",
+    "buy_url": "https://app.vmiss.com/store/us-los-angeles-bgp/basic",
+    "notify_above": 0,
+    "fetch": "flare"
+  },
+  {
+    "name": "VMISS 洛杉矶 TRI DC2 Core（$10 CAD/月）",
+    "url": "https://app.vmiss.com/store/us-los-angeles-bgp",
+    "stock": "badge",
+    "oos_pattern": "US\\.LA\\.TRI\\.DC2\\.Core[\\s\\S]{0,200}?(?:0\\s*(?:Available|可用)|Out of Stock|缺货|缺貨|售罄)",
+    "buy_url": "https://app.vmiss.com/store/us-los-angeles-bgp/core",
+    "notify_above": 0,
+    "fetch": "flare"
+  },
+  {
+    "name": "VMISS 洛杉矶 9929 Basic（$5 CAD/月）",
+    "url": "https://app.vmiss.com/store/us-los-angeles-9929",
+    "stock": "badge",
+    "oos_pattern": "US\\.LA\\.9929\\.Basic[\\s\\S]{0,200}?(?:0\\s*(?:Available|可用)|Out of Stock|缺货|缺貨|售罄)",
+    "buy_url": "https://app.vmiss.com/store/us-los-angeles-9929/basic",
+    "notify_above": 0,
+    "fetch": "flare"
+  },
+  {
+    "name": "VMISS 洛杉矶 9929 Core（$10 CAD/月）",
+    "url": "https://app.vmiss.com/store/us-los-angeles-9929",
+    "stock": "badge",
+    "oos_pattern": "US\\.LA\\.9929\\.Core[\\s\\S]{0,200}?(?:0\\s*(?:Available|可用)|Out of Stock|缺货|缺貨|售罄)",
+    "buy_url": "https://app.vmiss.com/store/us-los-angeles-9929/core",
+    "notify_above": 0,
+    "fetch": "flare"
+  }
+]
