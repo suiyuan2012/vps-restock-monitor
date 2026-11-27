@@ -1,23 +1,19 @@
-
 import urllib.request, json, re, os, time
 FS=os.environ.get("FLARESOLVERR_URL","http://localhost:8191").rstrip("/")+"/v1"
-def post(p, retries=4):
+def post(p, retries=5):
     last=None
     for i in range(retries):
         try:
             req=urllib.request.Request(FS,data=json.dumps(p).encode(),headers={"Content-Type":"application/json"})
             return json.load(urllib.request.urlopen(req,timeout=150))
         except Exception as e:
-            last=e; time.sleep(5*(i+1))
+            last=e; time.sleep(6*(i+1))
     raise last
 def get_text(u):
-    try:
-        post({"cmd":"sessions.create","session":u})
-    except Exception:
-        pass
+    try: post({"cmd":"sessions.create","session":u})
+    except Exception: pass
     d=post({"cmd":"request.get","url":u,"session":u,"maxTimeout":120000})
-    h=d["solution"]["response"]
-    return re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",h))
+    return re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",d["solution"]["response"]))
 urls=["https://app.vmiss.com/store/us-los-angeles-cn2",
       "https://app.vmiss.com/store/us-los-angeles-tri",
       "https://app.vmiss.com/store/us-los-angeles-bgp",
