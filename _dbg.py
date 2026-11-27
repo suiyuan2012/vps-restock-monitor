@@ -9,22 +9,18 @@ def post(p, retries=5):
         except Exception as e:
             last=e; time.sleep(6*(i+1))
     raise last
-def get_text(u):
+def get(u):
     try: post({"cmd":"sessions.create","session":u})
     except Exception: pass
     d=post({"cmd":"request.get","url":u,"session":u,"maxTimeout":120000})
-    return re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",d["solution"]["response"]))
-urls=["https://app.vmiss.com/store/us-los-angeles-cn2",
-      "https://app.vmiss.com/store/us-los-angeles-tri",
-      "https://app.vmiss.com/store/us-los-angeles-bgp",
-      "https://app.vmiss.com/store/us-los-angeles-9929"]
-for u in urls:
-    try:
-        t=get_text(u)
-        print("\n===URL===",u,"len",len(t))
-        for m in re.finditer(r".{0,45}(?:Available|可用|缺货|售罄|库存).{0,22}", t, re.I):
-            print("QTY:",t[m.start():m.end()])
-        for m in re.finditer(r"US\s*\.\s*LA\s*\.\s*[A-Z0-9.]+", t):
-            print("PLAN:",t[m.start():m.start()+70])
-    except Exception as e:
-        print("ERR",u,repr(e)[:120])
+    return d["solution"]["response"]
+u="https://app.vmiss.com/store/us-los-angeles-tri"
+h=get(u)
+print("len",len(h))
+# 提取所有 /store/ 子页链接
+links=sorted(set(re.findall(r'href="(/store/[^"#?]+)"', h)))
+print("LINKS:")
+for l in links: print(" ",l)
+# 也找 order/cart 链接
+for m in re.finditer(r'href="([^"]*(?:cart|order|add)[^"]*)"', h, re.I):
+    print("ORDER:",m.group(1)[:90])
