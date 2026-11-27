@@ -79,5 +79,50 @@
     "buy_url": "https://app.vmiss.com/store/us-los-angeles-9929/core",
     "notify_above": 0,
     "fetch": "flare"
+  },
+  {
+    "name": "ACEBGP 日本 TRI Mini（¥29.90/月）",
+    "url": "https://www.acebgp.com/store/jp-tri/jp-tri-mini",
+    "stock": "badge",
+    "oos_pattern": "缺货中|Out of Stock|Sold Out|0 可用|0 台",
+    "buy_url": "https://www.acebgp.com/store/jp-tri/jp-tri-mini",
+    "notify_above": 0,
+    "fetch": "auto"
+  },
+  {
+    "name": "ACEBGP 日本 TRI Plus（¥39.80/月）",
+    "url": "https://www.acebgp.com/store/jp-tri/jp-tri-plus",
+    "stock": "badge",
+    "oos_pattern": "缺货中|Out of Stock|Sold Out|0 可用|0 台",
+    "buy_url": "https://www.acebgp.com/store/jp-tri/jp-tri-plus",
+    "notify_above": 0,
+    "fetch": "auto"
+  },
+  {
+    "name": "ACEBGP 日本 TRI Pro（¥79.00/月）",
+    "url": "https://www.acebgp.com/store/jp-tri/jp-tri-pro",
+    "stock": "badge",
+    "oos_pattern": "缺货中|Out of Stock|Sold Out|0 可用|0 台",
+    "buy_url": "https://www.acebgp.com/store/jp-tri/jp-tri-pro",
+    "notify_above": 0,
+    "fetch": "auto"
+  },
+  {
+    "name": "ACEBGP 日本 TRI Max（¥169.00/月）",
+    "url": "https://www.acebgp.com/store/jp-tri/jp-tri-max",
+    "stock": "badge",
+    "oos_pattern": "缺货中|Out of Stock|Sold Out|0 可用|0 台",
+    "buy_url": "https://www.acebgp.com/store/jp-tri/jp-tri-max",
+    "notify_above": 0,
+    "fetch": "auto"
+  },
+  {
+    "name": "ACEBGP 日本 TRI Ultra（¥358.00/月）",
+    "url": "https://www.acebgp.com/store/jp-tri/jp-tri-ultra",
+    "stock": "badge",
+    "oos_pattern": "缺货中|Out of Stock|Sold Out|0 可用|0 台",
+    "buy_url": "https://www.acebgp.com/store/jp-tri/jp-tri-ultra",
+    "notify_above": 0,
+    "fetch": "auto"
   }
 ]
